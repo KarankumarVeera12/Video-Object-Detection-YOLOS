@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Input and output videos
+video/
+*.mp4
+
+# Generated output
+detected_frames/
+detection_report.xlsx
+traffic_detection.xlsx
+detected_output.jpg
+
+# IDE
+.vscode/
+
+# Model cache
+.cache/
